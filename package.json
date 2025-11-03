@@ -1,11 +1,12 @@
 {
-  "name": "Manus",
+  "name": "@kaho0924/manus",
   "version": "0.1.0",
   "description": "A Model Context Protocol (MCP) server that provides integration with the Manus API, enabling AI assistants to interact with Manus&#39;s powerful AI agent capabilities.",
-  "private": true,
+  "private": false,
   "type": "module",
+  "homepage": "https://github.com/HJH0924/manus-mcp",
   "bin": {
-    "Manus": "./build/index.js"
+    "manus": "./build/index.js"
   },
   "files": [
     "build"
