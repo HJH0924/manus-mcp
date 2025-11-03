@@ -2,6 +2,27 @@
 
 A Model Context Protocol (MCP) server that provides integration with the Manus API, enabling AI assistants to interact with Manus's powerful AI agent capabilities.
 
+## Quick Start
+
+To use with Claude Desktop, add the following configuration:
+
+On MacOS: `~/Library/Application Support/Claude/claude_desktop_config.json`
+On Windows: `%APPDATA%/Claude/claude_desktop_config.json`
+
+```json
+{
+  "mcpServers": {
+    "manus": {
+      "command": "npx",
+      "args": ["-y", "@kaho0924/manus"],
+      "env": {
+        "MANUS_API_KEY": "your-api-key-here"
+      }
+    }
+  }
+}
+```
+
 This TypeScript-based MCP server provides seamless integration with the Manus Integrations API, allowing AI assistants to:
 - Create and manage AI tasks with the Manus agent
 - Upload and manage files for task attachments
@@ -96,29 +117,6 @@ Optionally, set a custom API base URL (defaults to `https://api.manus.ai`):
 ```bash
 export MANUS_API_BASE_URL="https://api.manus.ai"
 ```
-
-### Claude Desktop Integration
-
-To use with Claude Desktop, add the server config:
-
-On MacOS: `~/Library/Application Support/Claude/claude_desktop_config.json`
-On Windows: `%APPDATA%/Claude/claude_desktop_config.json`
-
-```json
-{
-  "mcpServers": {
-    "manus": {
-      "command": "node",
-      "args": ["/absolute/path/to/manus-mcp/build/index.js"],
-      "env": {
-        "MANUS_API_KEY": "your-api-key-here"
-      }
-    }
-  }
-}
-```
-
-**Important:** Replace `/absolute/path/to/manus-mcp` with the actual path to your installation, and `your-api-key-here` with your actual Manus API key.
 
 ### Debugging
 
